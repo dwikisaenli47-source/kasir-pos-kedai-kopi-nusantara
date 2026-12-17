@@ -1,0 +1,17 @@
+{
+  "name": "Kasir POS & Kitchen Display",
+  "short_name": "Kasir POS",
+  "description": "Aplikasi POS Kasir, Tablet Dapur, Layar Antrean, dan Rekap Owner",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF2",
+  "theme_color": "#92400E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
