@@ -4,3 +4,9 @@ dist
 .env.local
 .env.setup
 *.local
+java-pos/db.properties
+java-pos/*.db
+java-pos/bin/
+java-pos/lib/
+java-pos/logs/
+java-pos/reports/
