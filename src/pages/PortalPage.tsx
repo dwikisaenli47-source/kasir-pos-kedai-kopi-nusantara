@@ -4,12 +4,10 @@ import {
   BarChart3,
   ChefHat,
   Coffee,
-  Download,
   Monitor,
   ShoppingBag,
   ArrowRight,
   ShieldCheck,
-  Terminal,
 } from 'lucide-react';
 import { isEmailAllowedForRoute, ROUTE_META, useAuth } from '../lib/supabase';
 import { STORE_NAME } from '../lib/format';
@@ -145,35 +143,6 @@ export function PortalPage() {
             );
           })}
         </div>
-
-        <section
-          aria-label="Unduh aplikasi desktop Java 17"
-          className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#E7DCC8] bg-white p-5 shadow-xs sm:flex-row sm:items-center sm:justify-between"
-        >
-          <div className="flex items-start gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-amber-200 bg-amber-100 text-amber-900">
-              <Terminal className="h-5 w-5" aria-hidden="true" />
-            </div>
-            <div>
-              <h2 className="font-display text-base font-bold text-stone-900">
-                Aplikasi Desktop Java 17 (Swing + JDBC + Java 2D)
-              </h2>
-              <p className="mt-0.5 text-sm text-stone-600">
-                Versi desktop PBO yang berbagi basis data PostgreSQL Supabase dengan Web POS ini
-                (mendukung fallback otomatis ke SQLite lokal saat offline).
-              </p>
-            </div>
-          </div>
-
-          <a
-            href="/downloads/java-pos.zip"
-            download="java-pos.zip"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-amber-800 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-amber-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-800 focus-visible:ring-offset-2"
-          >
-            <Download className="h-4 w-4" aria-hidden="true" />
-            <span>Unduh Paket Java POS (.zip)</span>
-          </a>
-        </section>
       </main>
 
       <PasswordModal
