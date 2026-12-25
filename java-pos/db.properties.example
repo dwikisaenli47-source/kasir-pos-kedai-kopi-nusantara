@@ -1,5 +1,0 @@
-# Salin menjadi db.properties lalu isi kredensial PostgreSQL Supabase Anda
-db.url=jdbc:postgresql://HOST:5432/postgres?sslmode=require
-db.user=postgres.PROJECT_REF
-db.password=YOUR_PASSWORD
-db.sqlite.path=kasir_local.db
